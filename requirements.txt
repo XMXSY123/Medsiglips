@@ -1,0 +1,33 @@
+# MedSigLIP 本地部署依赖 (参考 quick_start_with_hugging_face.ipynb)
+# 安装: pip install -r requirements.txt
+
+# 核心：模型与推理
+transformers>=4.45.0
+torch>=2.0.0
+torchvision
+
+# 图像与数值
+Pillow>=9.0.0
+numpy>=1.24.0
+
+# SiglipTokenizer 依赖（零样本分类等需要）
+sentencepiece>=0.1.99
+
+# Hugging Face 模型下载与登录
+huggingface_hub>=0.20.0
+accelerate
+
+# 可视化（notebook 中画 embedding 用）
+matplotlib>=3.7.0
+
+# 进度条（run_birads_classification.py 可选）
+tqdm>=4.65.0
+
+# 微调 BIRADS（fine_tune_birads.py，含 LoRA）
+datasets>=2.14.0
+evaluate>=0.4.0
+peft>=0.10.0
+
+# 可选：与官方评估一致的图像 resize（使用 tf.image.resize）
+# 若不使用「可选 resize」单元可不必安装
+# tensorflow>=2.14.0
